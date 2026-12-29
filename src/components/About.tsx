@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform, type MotionValue } from 'framer-motion
 import { FadeIn, ContactButton } from './ui';
 
 const TEXT =
-  '탄소관리와 공장 에너지관리 B2B SaaS에서 UX/UI 기획, 디자인, 프론트엔드 개발을 혼자 맡아 왔습니다. 고객 현장을 직접 보고 화면 구조를 다시 설계하고, 화면에 나온 숫자가 맞는지까지 제 일로 봅니다. 운영 중인 서비스를 깨뜨리지 않고 바꾸는 일을 좋아합니다.';
+  '탄소관리와 공장 에너지관리 B2B SaaS에서 화면과 UX를 맡고 있는 프론트엔드 개발자입니다. 무엇을 만들지 정하고 결과를 검증하는 일은 직접 하고, 구현은 AI 에이전트와 함께 합니다. 고객 현장을 직접 보고 화면 구조를 다시 설계하고, 화면에 나온 숫자가 맞는지까지 제 일로 봅니다. 운영 중인 서비스를 깨뜨리지 않고 바꾸는 일을 좋아합니다.';
 
 function Char({ ch, progress, range }: { ch: string; progress: MotionValue<number>; range: [number, number] }) {
   const opacity = useTransform(progress, range, [0.2, 1]);

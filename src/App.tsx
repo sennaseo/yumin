@@ -3,6 +3,7 @@ import Marquee from './components/Marquee';
 import About from './components/About';
 import Services from './components/Services';
 import Projects from './components/Projects';
+import Cases from './components/Cases';
 import Contact from './components/Contact';
 
 export default function App() {
@@ -13,6 +14,7 @@ export default function App() {
       <About />
       <Services />
       <Projects />
+      <Cases />
       <Contact />
     </main>
   );

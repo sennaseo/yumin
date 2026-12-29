@@ -11,7 +11,7 @@ const SERVICES = [
   },
   {
     name: '프론트엔드 개발',
-    desc: 'React, TypeScript, Next.js로 화면을 구현합니다. 어댑터 계층을 한 겹 두어 UI 파일 33개를 수정하지 않고 신규 API로 옮겼고, 테스트 368건이 그대로 통과했습니다.',
+    desc: 'React, TypeScript, Next.js로 화면을 구현합니다. 어댑터 계층을 한 겹 두는 구조를 정해 UI 파일 33개를 수정하지 않고 신규 API로 옮겼고, 테스트 368건이 그대로 통과했습니다.',
   },
   {
     name: '데이터 검증',
