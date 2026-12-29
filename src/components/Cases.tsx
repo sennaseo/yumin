@@ -36,6 +36,35 @@ const CASES: [string, string, string, string][] = [
 
 const LABELS = ['문제', '한 일', '결과'];
 
+// 2026년 10~12월 작업 [제목, 시기, 내용]
+const RECENT: [string, string, string][] = [
+  [
+    'CMTS React 구조 개편',
+    '2026.12',
+    '화면 107개가 API를 직접 불러 조회·저장 흐름까지 조립하던 구조를 화면, 훅, 설정, API 층으로 나눴습니다. 규칙을 어기면 빌드가 실패하는 검증 스크립트를 두었고, 테스트 867건이 개편 전과 똑같이 통과했습니다.',
+  ],
+  [
+    'CMTS 레거시 제거 계획',
+    '2026.12',
+    '레거시 화면 142개가 공통 스크립트 10개에 묶여 있어 바로 지울 수 없었습니다. 화면 승격, 서버 진입점 전환, 주소 이동, 삭제 순서로 계획을 세웠습니다.',
+  ],
+  [
+    'FEMS 전력 품질·대시보드 개선',
+    '2026.12',
+    '화면 비평에서 나온 지적을 반영했습니다. 고조파·불평형 차트에 기준선을 넣고, 기간을 빠르게 고르게 하고, 값이 없는 것과 0을 구분했습니다.',
+  ],
+  [
+    'EARA 에너지 AI 분석 화면 재설계',
+    '2026.11 ~ 12',
+    '메뉴 8개짜리 화면을 기준치, 최근 7일 비교, 공정 시뮬레이션, 데이터 신뢰도, 보고서의 다섯 단계 흐름으로 다시 짰습니다. 화면마다 결론 한 문장을 가장 크게 두었습니다.',
+  ],
+  [
+    '하이지노 홈페이지 개편',
+    '2026.10 ~ 12',
+    '전 화면을 개편하고 제품 소개를 추가했습니다. 검색 봇이 본문을 읽을 수 있도록 빌드할 때 HTML을 미리 채워 두는 프리렌더를 적용했습니다.',
+  ],
+];
+
 export default function Cases() {
   return (
     <section id="cases" className="bg-[#0C0C0C] px-5 sm:px-8 md:px-10 pb-[120px] sm:pb-36">
@@ -62,6 +91,31 @@ export default function Cases() {
                 </div>
               ))}
             </dl>
+          </FadeIn>
+        ))}
+      </div>
+
+      <FadeIn
+        as="h2"
+        y={40}
+        className="hero-heading font-black uppercase leading-none tracking-tight text-center mt-24 sm:mt-32 mb-6"
+        style={{ fontSize: 'clamp(3rem,12vw,160px)' }}
+      >
+        Recent
+      </FadeIn>
+      <FadeIn as="p" className="text-center font-light opacity-60 mb-12 sm:mb-16" style={{ fontSize: 'clamp(.9rem,1.4vw,1.1rem)' }}>
+        무엇을 만들지 정하고 결과를 검증하는 일은 직접, 구현은 AI 에이전트와 함께 했습니다.
+      </FadeIn>
+      <div className="max-w-5xl mx-auto">
+        {RECENT.map(([title, when, text]) => (
+          <FadeIn key={title} className="py-8 sm:py-10 border-t border-[rgba(215,226,234,.2)] last:border-b sm:grid sm:grid-cols-[1fr_2fr] sm:gap-10">
+            <h3 className="font-semibold leading-snug mb-3 sm:mb-0" style={{ fontSize: 'clamp(1.15rem,2.2vw,1.9rem)' }}>
+              {title}
+              <span className="block mt-1 text-[13px] font-light tracking-[.08em] opacity-50">{when}</span>
+            </h3>
+            <p className="font-light leading-relaxed opacity-90" style={{ fontSize: 'clamp(.9rem,1.4vw,1.1rem)' }}>
+              {text}
+            </p>
           </FadeIn>
         ))}
       </div>
